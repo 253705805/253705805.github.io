@@ -129,12 +129,22 @@ section{padding:78px 0}
 .dl-side li{margin:8px 0}
 .dl-side code{background:#f1f4fb;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:12.5px}
 
+/* packs */
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pack{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:6px;transition:.25s}
+.pack:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#d5defa}
+.pack b{font-size:17px;font-weight:800}
+.pack span{font-size:13px;color:var(--ink-3)}
+.pack .pbtn{margin-top:12px;align-self:flex-start;padding:8px 18px;border-radius:10px;background:rgba(47,92,255,.08);color:var(--brand);font-size:14px;font-weight:600}
+.pack .pbtn:hover{background:var(--brand);color:#fff}
+
 footer{padding:34px 0;text-align:center;color:var(--ink-3);font-size:13px}
 footer b{color:var(--ink);font-weight:700}
 
 @media (max-width:960px){
   .hero-grid,.dl{grid-template-columns:1fr}
   .modules{grid-template-columns:repeat(2,1fr)}
+  .packs{grid-template-columns:repeat(2,1fr)}
   .shots,.tech-grid{grid-template-columns:1fr}
   .stats{grid-template-columns:repeat(2,1fr)}
   .nav-links{display:none}
@@ -143,6 +153,7 @@ footer b{color:var(--ink);font-weight:700}
 }
 @media (max-width:560px){
   .modules{grid-template-columns:1fr}
+  .packs{grid-template-columns:1fr}
   section{padding:56px 0}
 }
 
@@ -166,6 +177,7 @@ footer b{color:var(--ink);font-weight:700}
       <a href="#shots">界面预览</a>
       <a href="#tech">部署方式</a>
       <a href="#download">获取软件</a>
+      <a href="#more">更多套件</a>
     </nav>
     <a class="nav-cta" href="#download">了解锦瑞ERP</a>
   </div>
@@ -310,6 +322,26 @@ footer b{color:var(--ink);font-weight:700}
             <li>用管理员账号登录，先建商品档案，即可开单收银。</li>
           </ol>
         </div>
+      </div>
+    </div>
+  </section>
+  <section id="more">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">安装包下载</div>
+        <h2>更多 ERP 安装包（2026-12-21 构建）</h2>
+        <p>同批打包的 9 套 ERP Windows 安装包，均由本仓库 Releases 托管；GitHub 附件名需用英文，括号内为对应中文名。</p>
+      </div>
+      <div class="packs">
+        <div class="pack"><b>万汇ERP</b><span>WanHuiERP · 约 23.7 MB</span><a class="pbtn" href="https://github.com/zxz3721/zxz3721.github.io/releases/download/erp-20261221/WanHuiERP_20261221.exe">下载安装包</a></div>
+        <div class="pack"><b>九章ERP</b><span>JiuZhangERP · 约 9.8 MB</span><a class="pbtn" href="https://github.com/zxz3721/zxz3721.github.io/releases/download/erp-20261221/JiuZhangERP_20261221.exe">下载安装包</a></div>
+        <div class="pack"><b>正言ERP</b><span>ZhengYanERP · 约 9.4 MB</span><a class="pbtn" href="https://github.com/zxz3721/zxz3721.github.io/releases/download/erp-20261221/ZhengYanERP_20261221.exe">下载安装包</a></div>
+        <div class="pack"><b>汇业ERP</b><span>HuiYeERP · 约 11.7 MB</span><a class="pbtn" href="https://github.com/zxz3721/zxz3721.github.io/releases/download/erp-20261221/HuiYeERP_20261221.exe">下载安装包</a></div>
+        <div class="pack"><b>百川ERP</b><span>BaiChuanERP · 约 24.9 MB</span><a class="pbtn" href="https://github.com/zxz3721/zxz3721.github.io/releases/download/erp-20261221/BaiChuanERP_20261221.exe">下载安装包</a></div>
+        <div class="pack"><b>经纬ERP</b><span>JingWeiERP · 约 23.9 MB</span><a class="pbtn" href="https://github.com/zxz3721/zxz3721.github.io/releases/download/erp-20261221/JingWeiERP_20261221.exe">下载安装包</a></div>
+        <div class="pack"><b>衡通ERP</b><span>HengTongERP · 约 27.3 MB</span><a class="pbtn" href="https://github.com/zxz3721/zxz3721.github.io/releases/download/erp-20261221/HengTongERP_20261221.exe">下载安装包</a></div>
+        <div class="pack"><b>锦瑞ERP</b><span>JinRuiERP · 约 15.7 MB</span><a class="pbtn" href="https://github.com/zxz3721/zxz3721.github.io/releases/download/erp-20261221/JinRuiERP_20261221.exe">下载安装包</a></div>
+        <div class="pack"><b>风华ERP</b><span>FengHuaERP · 约 16.6 MB</span><a class="pbtn" href="https://github.com/zxz3721/zxz3721.github.io/releases/download/erp-20261221/FengHuaERP_20261221.exe">下载安装包</a></div>
       </div>
     </div>
   </section>
