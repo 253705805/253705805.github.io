@@ -6,13 +6,13 @@
 
 ## 在线官网
 
-👉 官网首页（锦瑞ERP）：https://253705805.github.io
+👉 官网首页（12 套 ERP 总览）：https://253705805.github.io
 
 ### 12 套 ERP 独立网址
 
 | 系统 | 独立网址 |
 |---|---|
-| 锦瑞ERP（首页） | https://253705805.github.io/ |
+| 锦瑞ERP | https://253705805.github.io/jinrui/ |
 | 汇业ERP | https://253705805.github.io/huiye/ |
 | 百川ERP | https://253705805.github.io/baichuan/ |
 | 万汇ERP | https://253705805.github.io/wanhui/ |
@@ -25,7 +25,7 @@
 | 鼎仓ERP | https://253705805.github.io/dingcang/ |
 | 柠檬ERP | https://253705805.github.io/lemon/ |
 
-> 旧地址 `/{名称}.html` 会自动跳转到对应网址；锦瑞ERP 的 `/jinrui/` 与 `/jinrui.html` 会自动跳转到首页。
+> 旧地址 `/{名称}.html` 会自动跳转到对应网址；各系统页面（包括锦瑞ERP）均提供“返回首页”回到门户首页。
 
 ## 模块一览
 
