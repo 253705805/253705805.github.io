@@ -6,7 +6,26 @@
 
 ## 在线官网
 
-👉 https://253705805.github.io
+👉 官网首页：https://253705805.github.io
+
+### 12 套 ERP 独立网址
+
+| 系统 | 独立网址 |
+|---|---|
+| 锦瑞ERP | https://253705805.github.io/jinrui/ |
+| 汇业ERP | https://253705805.github.io/huiye/ |
+| 百川ERP | https://253705805.github.io/baichuan/ |
+| 万汇ERP | https://253705805.github.io/wanhui/ |
+| 经纬ERP | https://253705805.github.io/jingwei/ |
+| 九章ERP | https://253705805.github.io/jiuzhang/ |
+| 风华ERP | https://253705805.github.io/fenghua/ |
+| 衡通ERP | https://253705805.github.io/hengtong/ |
+| 正言ERP | https://253705805.github.io/zhengyan/ |
+| 磐石ERP | https://253705805.github.io/panshi/ |
+| 鼎仓ERP | https://253705805.github.io/dingcang/ |
+| 柠檬ERP | https://253705805.github.io/lemon/ |
+
+> 旧地址 `/{名称}.html` 会自动跳转到对应的独立网址。
 
 ## 模块一览
 
