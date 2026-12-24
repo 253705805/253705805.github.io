@@ -93,6 +93,17 @@ section{padding:72px 0}
 .trial-grid a{font-size:15px;font-weight:700;color:var(--brand-deep)}
 .trial-box p{margin-top:14px;font-size:13.5px;color:var(--ink-2)}
 .trial-box p b{color:var(--brand)}
+/* 操作说明 */
+.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.guide-step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 20px;transition:.25s}
+.guide-step:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#d5defa}
+.guide-step .gn{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;font-size:13px;margin-bottom:12px}
+.guide-step h3{font-size:16px;font-weight:700;margin-bottom:6px}
+.guide-step p{font-size:13.5px;color:var(--ink-2);line-height:1.7}
+.guide-step code,.guide-tip code{background:#f1f4fb;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:12.5px;word-break:break-all}
+.guide-tip{margin-top:18px;background:#fff;border:1px dashed #c8d3ee;border-radius:14px;padding:15px 20px;font-size:13.5px;color:var(--ink-2)}
+.guide-tip b{color:var(--brand-deep)}
+@media(max-width:960px){.guide-grid{grid-template-columns:1fr}}
 footer{padding:34px 0;text-align:center;color:var(--ink-3);font-size:13px}
 footer b{color:var(--ink);font-weight:700}
 footer a{color:var(--brand)}
@@ -117,7 +128,7 @@ footer a{color:var(--brand)}
 @media(max-width:560px){.modules{grid-template-columns:1fr}.trial-grid{grid-template-columns:1fr}section{padding:54px 0}}
 </style></head><body><main id='top'><header><div class="wrap nav">
 <a class="logo" href="/panshi/"><span class="mark">磐</span><span>磐石·企业ERP平台<small>PANSHI ERP</small></span></a>
-<nav class="nav-links"><a href="#modules">核心功能</a><a href="#shots">界面预览</a><a href="#tech">部署方式</a><a href="#download">获取软件</a><a href="/">返回首页</a></nav><a class="nav-cta" href="#download">获取磐石·企业ERP平台</a></div></header><div class="notice-bar"><div class="wrap">
+<nav class="nav-links"><a href="#modules">核心功能</a><a href="#shots">界面预览</a><a href="#guide">操作说明</a><a href="#tech">部署方式</a><a href="#download">获取软件</a><a href="/">返回首页</a></nav><a class="nav-cta" href="#download">获取磐石·企业ERP平台</a></div></header><div class="notice-bar"><div class="wrap">
 <span class="n-tag">使用声明</span>
 <span>本站及所提供软件、资料<b>仅供个人测试与学习研究使用</b>，请勿用于商业运营或生产环境；请遵守相关法律法规，由此产生的风险由使用者自行承担。</span>
 </div></div><div class="hero"><div class="wrap hero-grid"><div>
@@ -144,21 +155,23 @@ footer a{color:var(--brand)}
 <div class="tech-card"><h3><i></i>局域网模式</h3><p>收银台、仓库、办公多台电脑共用一套数据，实时同步库存与单据。</p><ul><li>多门店独立管理</li><li>总仓配货与门店调拨</li><li>按角色分配菜单权限</li></ul></div>
 <div class="tech-card"><h3><i></i>外网访问</h3><p>通过内网穿透或公网部署，手机与异地门店也能随时查看经营数据。</p><ul><li>手机版页面自适应</li><li>可搭配固定域名与 HTTPS</li><li>无需公网 IP 也可访问</li></ul></div>
 </div><div class="note">提示：本页是托管在 GitHub Pages 上的<strong>产品介绍站</strong>。GitHub Pages 只能存放静态网页，无法运行 磐石·企业ERP平台 的服务端程序，因此软件本体需在您的电脑或云服务器上安装运行。技术架构：Java Spring Boot + H2/MySQL。</div>
+</div></section><section id="guide"><div class="wrap"><div class="sec-head">
+<div class="sec-kicker">操作说明</div><h2>磐石·企业ERP平台 快速上手</h2>
+<p>从下载安装到日常开单，按下面 6 步操作即可用起来。</p></div>
+<div class="guide-grid"><div class="guide-step"><span class="gn">01</span><h3>下载安装</h3><p>点击下方下载按钮保存 <code>PanShiERP_V2.24_Setup.exe</code>，双击按向导完成安装（默认安装到无空格路径，避免数据库路径截断）。</p></div><div class="guide-step"><span class="gn">02</span><h3>启动访问</h3><p>双击「磐石ERP_V2.24」启动；也可打开控制台 <code>http://localhost:8090</code>，点「启动 ERP」→「打开系统」，系统地址 <code>http://localhost:8080</code>。</p></div><div class="guide-step"><span class="gn">03</span><h3>激活登录</h3><p>首次启动写入 30 天试用，输入通用激活密码 <code>ERP-TRIAL-2026-ERP</code> 激活；管理员 <code>admin</code> / <code>admin123</code>（店长 <code>store1</code> / <code>password</code>、<code>store2</code> / <code>password</code>）。</p></div><div class="guide-step"><span class="gn">04</span><h3>商品中心</h3><p>维护商品档案、颜色尺码规格、条码与价格。</p></div><div class="guide-step"><span class="gn">05</span><h3>日常业务</h3><p>采购单 → 库存查询、盘点、调拨 → 销售单与 POS 收银 → 会员管理 → 仪表盘查看门店经营数据。</p></div><div class="guide-step"><span class="gn">06</span><h3>系统管理</h3><p>在「系统管理」配置用户权限与数据字典；数据库支持 H2 / MySQL。</p></div></div>
+<div class="guide-tip"><b>温馨提示：</b>首次使用请先完成激活与登录，再录入基础资料；涉及库存、财务的单据请先核对期初数据。操作中遇到问题，可通过 QQ 253705805 联系。</div>
 </div></section><section id="download"><div class="wrap"><div class="dl">
-<div class="dl-card" data-mark="磐"><h2>磐石·企业ERP平台 2026</h2>
+<div class="dl-card" data-mark="磐"><h2>磐石·企业ERP平台 V2.24</h2>
 <p>安装后即可本地使用，支持单机与多门店部署。内置 30 天通用试用，输入试用密码即可开通。</p>
-<a class="btn" href="https://github.com/253705805/253705805.github.io/releases/download/erp-20261221/PanShiERP_20261221_Setup.exe">下载安装包（约 107 MB）</a>
-<div class="dl-meta"><div><span>当前版本</span><b>20261221</b></div><div><span>安装包大小</span><b>约 107 MB</b></div><div><span>适用系统</span><b>Windows 10 / 11</b></div></div>
+<a class="btn" href="https://github.com/253705805/253705805.github.io/releases/download/v2.24/PanShiERP_V2.24_Setup.exe">下载安装包（约 107.2 MB）</a>
+<div class="dl-meta"><div><span>当前版本</span><b>V2.24</b></div><div><span>安装包大小</span><b>约 107.2 MB</b></div><div><span>适用系统</span><b>Windows 10 / 11</b></div></div>
 </div><div class="dl-side"><h3>获取与安装</h3><ol>
-<li>点击左侧按钮下载 <code>PanShiERP_20261221_Setup.exe</code>（由 GitHub Releases 托管）；</li>
+<li>点击左侧按钮下载 <code>PanShiERP_V2.24_Setup.exe</code>（由 GitHub Releases 托管）；</li>
 <li>双击安装包按向导完成安装，首次启动自动初始化数据库；</li>
 <li>输入通用激活密码 <code>ERP-TRIAL-2026-ERP</code> 开通 30 天试用，再用 <code>admin</code> / <code>admin123</code> 登录系统。</li>
 </ol></div></div>
 <div class="trial-box"><div class="trial-head">试用激活与登录</div><div class="trial-grid">
-<div><span>通用激活密码</span><code>ERP-TRIAL-2026-ERP</code></div>
-<div><span>默认管理员账号</span><code>admin</code></div>
-<div><span>默认管理员密码</span><code>admin123</code></div>
-<div><span>联系 QQ</span><a href="https://wpa.qq.com/msgrd?v=3&amp;uin=253705805&amp;site=qq&amp;menu=yes" target="_blank" rel="noopener">253705805</a></div>
+<div><span>通用激活密码</span><code>ERP-TRIAL-2026-ERP</code></div><div><span>默认管理员账号</span><code>admin</code></div><div><span>默认管理员密码</span><code>admin123</code></div><div><span>联系 QQ</span><a href="https://wpa.qq.com/msgrd?v=3&amp;uin=253705805&amp;site=qq&amp;menu=yes" target="_blank" rel="noopener">253705805</a></div>
 </div><p>安装包首次使用：输入通用激活密码开通 <b>30 天试用</b> → 使用 <code>admin</code> / <code>admin123</code> 登录 → 试用到期后可用正式设备授权码替换。安装或使用中遇到问题，欢迎通过 QQ 联系。</p></div>
 </div></section></main><footer><div class="wrap"><b>磐石·企业ERP平台</b> <span class="foot-cat">平台/综合型 ERP</span> · 磐石根基 · 稳健经营 &nbsp;|&nbsp; 模块化 ERP · 多门店服装零售 · Java 企业级架构 &nbsp;|&nbsp; © 2026<br>
 <a class="backlink" href="/">← 返回首页</a>
