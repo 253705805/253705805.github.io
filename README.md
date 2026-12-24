@@ -10,20 +10,20 @@
 
 ### 12 套 ERP 独立网址
 
-| 系统 | 独立网址 |
-|---|---|
-| 锦瑞ERP | https://253705805.github.io/jinrui/ |
-| 汇业ERP | https://253705805.github.io/huiye/ |
-| 百川ERP | https://253705805.github.io/baichuan/ |
-| 万汇ERP | https://253705805.github.io/wanhui/ |
-| 经纬ERP | https://253705805.github.io/jingwei/ |
-| 九章ERP | https://253705805.github.io/jiuzhang/ |
-| 风华ERP | https://253705805.github.io/fenghua/ |
-| 衡通ERP | https://253705805.github.io/hengtong/ |
-| 正言ERP | https://253705805.github.io/zhengyan/ |
-| 磐石ERP | https://253705805.github.io/panshi/ |
-| 鼎仓ERP | https://253705805.github.io/dingcang/ |
-| 柠檬ERP | https://253705805.github.io/lemon/ |
+| 编号 | 系统 | 独立网址 |
+|---|---|---|
+| 01 | 磐石ERP | https://253705805.github.io/panshi/ |
+| 02 | 柠檬ERP | https://253705805.github.io/lemon/ |
+| 03 | 衡通ERP | https://253705805.github.io/hengtong/ |
+| 04 | 经纬ERP | https://253705805.github.io/jingwei/ |
+| 05 | 锦瑞ERP | https://253705805.github.io/jinrui/ |
+| 06 | 正言ERP | https://253705805.github.io/zhengyan/ |
+| 07 | 风华ERP | https://253705805.github.io/fenghua/ |
+| 08 | 万汇ERP | https://253705805.github.io/wanhui/ |
+| 09 | 鼎仓ERP | https://253705805.github.io/dingcang/ |
+| 10 | 百川ERP | https://253705805.github.io/baichuan/ |
+| 11 | 九章ERP | https://253705805.github.io/jiuzhang/ |
+| 12 | 汇业ERP | https://253705805.github.io/huiye/ |
 
 > 旧地址 `/{名称}.html` 会自动跳转到对应网址；各系统页面（包括锦瑞ERP）均提供“返回首页”回到门户首页。
 
@@ -45,20 +45,20 @@
 
 ## 安装包下载（V2.24 构建，12 套）
 
-| 软件 | 安装包 | 大小 |
-|---|---|---|
-| 锦瑞ERP | [JinRuiERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/JinRuiERP_V2.24.exe) | 约 15.7 MB |
-| 汇业ERP | [HuiYeERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/HuiYeERP_V2.24.exe) | 约 11.8 MB |
-| 百川ERP | [BaiChuanERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/BaiChuanERP_V2.24.exe) | 约 24.9 MB |
-| 万汇ERP | [WanHuiERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/WanHuiERP_V2.24.exe) | 约 23.7 MB |
-| 经纬ERP | [JingWeiERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/JingWeiERP_V2.24.exe) | 约 23.9 MB |
-| 九章ERP | [JiuZhangERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/JiuZhangERP_V2.24.exe) | 约 9.8 MB |
-| 风华ERP | [FengHuaERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/FengHuaERP_V2.24.exe) | 约 16.6 MB |
-| 衡通ERP | [HengTongERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/HengTongERP_V2.24.exe) | 约 27.2 MB |
-| 正言ERP | [ZhengYanERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/ZhengYanERP_V2.24.exe) | 约 9.5 MB |
-| 磐石ERP | [PanShiERP_V2.24_Setup.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/PanShiERP_V2.24_Setup.exe) | 约 107.2 MB |
-| 鼎仓ERP | [DingCangERP_V2.24_Setup.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/DingCangERP_V2.24_Setup.exe) | 约 106.5 MB |
-| 柠檬ERP | [NingMengERP_V2.24_Setup.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/NingMengERP_V2.24_Setup.exe) | 约 273.9 MB |
+| 编号 | 软件 | 安装包 | 大小 |
+|---|---|---|---|
+| 01 | 磐石ERP | [PanShiERP_V2.24_Setup.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/PanShiERP_V2.24_Setup.exe) | 约 107.2 MB |
+| 02 | 柠檬ERP | [NingMengERP_V2.24_Setup.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/NingMengERP_V2.24_Setup.exe) | 约 273.9 MB |
+| 03 | 衡通ERP | [HengTongERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/HengTongERP_V2.24.exe) | 约 27.2 MB |
+| 04 | 经纬ERP | [JingWeiERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/JingWeiERP_V2.24.exe) | 约 23.9 MB |
+| 05 | 锦瑞ERP | [JinRuiERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/JinRuiERP_V2.24.exe) | 约 15.7 MB |
+| 06 | 正言ERP | [ZhengYanERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/ZhengYanERP_V2.24.exe) | 约 9.5 MB |
+| 07 | 风华ERP | [FengHuaERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/FengHuaERP_V2.24.exe) | 约 16.6 MB |
+| 08 | 万汇ERP | [WanHuiERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/WanHuiERP_V2.24.exe) | 约 23.7 MB |
+| 09 | 鼎仓ERP | [DingCangERP_V2.24_Setup.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/DingCangERP_V2.24_Setup.exe) | 约 106.5 MB |
+| 10 | 百川ERP | [BaiChuanERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/BaiChuanERP_V2.24.exe) | 约 24.9 MB |
+| 11 | 九章ERP | [JiuZhangERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/JiuZhangERP_V2.24.exe) | 约 9.8 MB |
+| 12 | 汇业ERP | [HuiYeERP_V2.24.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.24/HuiYeERP_V2.24.exe) | 约 11.8 MB |
 
 发布页：https://github.com/253705805/253705805.github.io/releases/tag/v2.24
 
