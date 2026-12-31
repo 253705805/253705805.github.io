@@ -1,27 +1,35 @@
-# 锦瑞软件 · ERP 套件官网（V2.25）
+# 锦瑞软件 · ERP 套件官网（V2.25 · 9 套在运系统）
 
-官网首页（10 套 ERP 总览）：https://253705805.github.io
+官网首页（9 套 ERP 总览，横向分组）：https://253705805.github.io
 
-本目录是官网构建源：`build_site.py` 生成门户首页 `index.html`、10 套独立产品页（`<slug>/index.html`）与旧地址跳转页（`<slug>.html`），截图取自 `screens/` 并内嵌到产品页中；发布仓库为 `gh-pages-repo/`。
+本目录是官网构建源：`build_site.py` 生成门户首页 `index.html`、9 套在运系统独立产品页（`<slug>/index.html`）与旧地址跳转页（`<slug>.html`）；截图取自 `screens/` 并内嵌到产品页中，发布仓库为 `gh-pages-repo/`。
 
-## 当前 10 套 ERP（4-3-3 分类）
+## 门户布局（三大分类横向分组，4-3-2）
 
-| 分类 | 序 | 系统 | 独立网址 |
+| 分类（横排） | 套数 | 系统（从左到右，与总控 01–09 一致） |
+|---|---|---|
+| 第一分类 · 平台/综合型 ERP | 4 套 | 星核ERP → 磐石ERP → 经纬ERP → 衡通ERP |
+| 第二分类 · 行业垂直 ERP | 3 套 | 锦瑞ERP → 正言ERP → 风华ERP |
+| 第三分类 · 专业单点系统 | 2 套 | 鼎仓ERP → 汇业ERP |
+
+## 当前 9 套官网产品
+
+| 序 | 系统 | 分类 | 独立网址 |
 |---|---|---|---|
-| 平台/综合型 ERP | 01 | 星核ERP | https://253705805.github.io/xinghe/ |
-| 平台/综合型 ERP | 02 | 磐石ERP | https://253705805.github.io/panshi/ |
-| 平台/综合型 ERP | 03 | 经纬ERP | https://253705805.github.io/jingwei/ |
-| 行业垂直 ERP | 04 | 锦瑞ERP | https://253705805.github.io/jinrui/ |
-| 行业垂直 ERP | 05 | 正言ERP | https://253705805.github.io/zhengyan/ |
-| 行业垂直 ERP | 06 | 风华ERP | https://253705805.github.io/fenghua/ |
-| 专业单点系统 | 07 | 鼎仓ERP | https://253705805.github.io/dingcang/ |
-| 平台/综合型 ERP | 08 | 衡通ERP | https://253705805.github.io/hengtong/ |
-| 专业单点系统 | 09 | 汇业ERP | https://253705805.github.io/huiye/ |
-| 专业单点系统 | 10 | 九章ERP | https://253705805.github.io/jiuzhang/ |
+| 01 | 星核ERP | 平台/综合型 ERP | https://253705805.github.io/xinghe/ |
+| 02 | 磐石ERP | 平台/综合型 ERP | https://253705805.github.io/panshi/ |
+| 03 | 经纬ERP | 平台/综合型 ERP | https://253705805.github.io/jingwei/ |
+| 04 | 锦瑞ERP | 行业垂直 ERP | https://253705805.github.io/jinrui/ |
+| 05 | 正言ERP | 行业垂直 ERP | https://253705805.github.io/zhengyan/ |
+| 06 | 风华ERP | 行业垂直 ERP | https://253705805.github.io/fenghua/ |
+| 07 | 鼎仓ERP | 专业单点系统 | https://253705805.github.io/dingcang/ |
+| 08 | 衡通ERP | 平台/综合型 ERP | https://253705805.github.io/hengtong/ |
+| 09 | 汇业ERP | 专业单点系统 | https://253705805.github.io/huiye/ |
 
-> 旧地址 `/{名称}.html` 会自动跳转到对应网址；各系统页面（包括锦瑞ERP）均提供“返回首页”回到门户首页。柠檬ERP 已于 2026-12-30 退役，不再参与官网与打包发布。
+> 旧地址 `/{名称}.html` 会自动跳转到对应网址；各系统页面（包括锦瑞ERP）均提供“返回首页”回到门户首页。
+> 柠檬ERP、九章ERP 已下线：官网不再展示九章卡片与产品页（`/jiuzhang/` 已移除）；九章 V2.25 安装包仍保留在 GitHub Release `v2.25` 供历史下载。
 
-## 安装包下载（V2.25 构建，10 套）
+## 安装包下载（V2.25 构建，官网 9 套）
 
 | 编号 | 软件 | 安装包 | 大小 |
 |---|---|---|---|
@@ -34,7 +42,6 @@
 | 07 | 鼎仓ERP | [DingCangERP_V2.25_Setup.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.25/DingCangERP_V2.25_Setup.exe) | 约 53.0 MB |
 | 08 | 衡通ERP | [HengTongERP_V2.25_Setup.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.25/HengTongERP_V2.25_Setup.exe) | 约 28.9 MB |
 | 09 | 汇业ERP | [HuiYeERP_V2.25_Setup.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.25/HuiYeERP_V2.25_Setup.exe) | 约 13.6 MB |
-| 10 | 九章ERP | [JiuZhangERP_V2.25_Setup.exe](https://github.com/253705805/253705805.github.io/releases/download/v2.25/JiuZhangERP_V2.25_Setup.exe) | 约 11.6 MB |
 
 发布页：https://github.com/253705805/253705805.github.io/releases/tag/v2.25
 
