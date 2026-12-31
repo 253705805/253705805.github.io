@@ -4,13 +4,13 @@
 
 本目录是官网构建源：`build_site.py` 生成门户首页 `index.html`、9 套在运系统独立产品页（`<slug>/index.html`）与旧地址跳转页（`<slug>.html`）；截图取自 `screens/` 并内嵌到产品页中，发布仓库为 `gh-pages-repo/`。
 
-## 门户布局（三大分类横向分组，4-3-2）
+## 门户布局（三大分类横向分组，3-3-3）
 
 | 分类（横排） | 套数 | 系统（从左到右，与总控 01–09 一致） |
 |---|---|---|
-| 第一分类 · 平台/综合型 ERP | 4 套 | 星核ERP → 磐石ERP → 经纬ERP → 衡通ERP |
+| 第一分类 · 平台/综合型 ERP | 3 套 | 星核ERP → 磐石ERP → 经纬ERP |
 | 第二分类 · 行业垂直 ERP | 3 套 | 锦瑞ERP → 正言ERP → 风华ERP |
-| 第三分类 · 专业单点系统 | 2 套 | 鼎仓ERP → 汇业ERP |
+| 第三分类 · 专业单点系统 | 3 套 | 鼎仓ERP → 衡通ERP → 汇业ERP |
 
 ## 当前 9 套官网产品
 
@@ -23,7 +23,7 @@
 | 05 | 正言ERP | 行业垂直 ERP | https://253705805.github.io/zhengyan/ |
 | 06 | 风华ERP | 行业垂直 ERP | https://253705805.github.io/fenghua/ |
 | 07 | 鼎仓ERP | 专业单点系统 | https://253705805.github.io/dingcang/ |
-| 08 | 衡通ERP | 平台/综合型 ERP | https://253705805.github.io/hengtong/ |
+| 08 | 衡通ERP | 专业单点系统 | https://253705805.github.io/hengtong/ |
 | 09 | 汇业ERP | 专业单点系统 | https://253705805.github.io/huiye/ |
 
 > 旧地址 `/{名称}.html` 会自动跳转到对应网址；各系统页面（包括锦瑞ERP）均提供“返回首页”回到门户首页。
